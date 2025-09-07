@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .cv-container {
+      background: #fff;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+    }
+    .foto {
+      background: #2c3e50;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .foto img {
+      width: 100%;
+      max-width: 180px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .info {
+      padding: 30px;
+    }
+    .nombre {
+      font-size: 2em;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+    .skills {
+      margin-top: 20px;
+    }
+    .skills h2 {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+    .skills ul {
+      list-style: none;
+      padding: 0;
+    }
+    .skills ul li {
+      background: #ecf0f1;
+      margin-bottom: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .skills ul li:hover {
+      background: #3498db;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <!-- Rama 1: Foto -->
+    <div class="foto">
+      <img src="img/FotoWhatsapp.jpeg" alt="Foto de perfil">
+    </div>
+
+    <div class="info">
+      <!-- Rama 2: Nombre -->
+      <div class="nombre">Tu Nombre Aquí</div>
+
+      <!-- Rama 3: Habilidades -->
+      <div class="skills">
+        <h2>Habilidades</h2>
+        <ul>
+          <li>HTML y CSS</li>
+          <li>JavaScript</li>
+          <li>Trabajo en equipo</li>
+          <li>Resolución de problemas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
