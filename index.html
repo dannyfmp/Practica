@@ -6,92 +6,229 @@
   <title>Hoja de Vida</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
-      background: #f4f6f9;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #ecf0f1;
       margin: 0;
-      padding: 0;
+      padding: 40px;
       display: flex;
       justify-content: center;
-      align-items: center;
-      min-height: 100vh;
     }
+
     .cv-container {
       background: #fff;
-      width: 80%;
-      max-width: 800px;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 900px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
       overflow: hidden;
       display: grid;
       grid-template-columns: 1fr 2fr;
     }
-    .foto {
+
+    /* Columna izquierda */
+    .left {
       background: #2c3e50;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 20px;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
     }
-    .foto img {
-      width: 100%;
-      max-width: 180px;
+
+    .left img {
+      width: 150px;
+      height: 150px;
       border-radius: 50%;
       border: 4px solid #fff;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      object-fit: cover;
+      margin-bottom: 20px;
     }
-    .info {
-      padding: 30px;
+
+    .left h2 {
+      font-size: 1.4em;
+      margin-bottom: 5px;
     }
-    .nombre {
-      font-size: 2em;
+
+    .left p {
+      margin: 4px 0;
+      font-size: 0.9em;
+      color: #dfe6e9;
+    }
+
+    .section-title {
+      margin-top: 25px;
+      font-size: 1.1em;
       font-weight: bold;
+      border-bottom: 2px solid #3498db;
+      display: inline-block;
+      padding-bottom: 3px;
+    }
+
+    .contact-info, .skills {
+      margin-top: 15px;
+      text-align: left;
+    }
+
+    .contact-info p {
+      margin: 6px 0;
+      font-size: 0.9em;
+    }
+
+    .skills .skill {
+      margin-bottom: 12px;
+    }
+
+    .skills .skill span {
+      display: block;
+      font-size: 0.85em;
+      margin-bottom: 4px;
+    }
+
+    .bar {
+      background: #34495e;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 10px;
+    }
+
+    .bar div {
+      height: 100%;
+      border-radius: 10px;
+    }
+
+    .html { width: 90%; background: #e67e22; }
+    .css { width: 80%; background: #2980b9; }
+    .js { width: 70%; background: #f1c40f; }
+    .teamwork { width: 85%; background: #27ae60; }
+    .problem { width: 75%; background: #8e44ad; }
+
+    /* Columna derecha */
+    .right {
+      padding: 30px;
       color: #2c3e50;
-      margin-bottom: 10px;
     }
-    .skills {
-      margin-top: 20px;
+
+    .nombre {
+      font-size: 2.2em;
+      font-weight: bold;
+      margin-bottom: 5px;
     }
-    .skills h2 {
+
+    .titulo {
       font-size: 1.2em;
-      margin-bottom: 10px;
+      color: #7f8c8d;
+      margin-bottom: 25px;
+    }
+
+    .right-section {
+      margin-bottom: 30px;
+    }
+
+    .right-section h2 {
+      font-size: 1.4em;
       color: #34495e;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #3498db;
+      display: inline-block;
+      padding-bottom: 4px;
     }
-    .skills ul {
-      list-style: none;
-      padding: 0;
+
+    .right-section p {
+      font-size: 1em;
+      margin-bottom: 12px;
+      text-align: justify;
+      line-height: 1.5em;
     }
-    .skills ul li {
-      background: #ecf0f1;
-      margin-bottom: 8px;
-      padding: 8px 12px;
-      border-radius: 8px;
-      transition: 0.3s;
+
+    .item {
+      margin-bottom: 15px;
     }
-    .skills ul li:hover {
-      background: #3498db;
-      color: #fff;
+
+    .item h3 {
+      font-size: 1.1em;
+      margin-bottom: 4px;
+      color: #2c3e50;
+    }
+
+    .item span {
+      font-size: 0.9em;
+      color: #7f8c8d;
     }
   </style>
 </head>
 <body>
   <div class="cv-container">
-    <!-- Rama 1: Foto -->
-    <div class="foto">
+    <!-- Columna izquierda -->
+    <div class="left">
       <img src="img/FotoWhatsapp.jpeg" alt="Foto de perfil">
+      <h2>Tu Nombre</h2>
+      <p>Desarrollador Web</p>
+
+      <div class="contact-info">
+        <div class="section-title">Contacto</div>
+        <p>📧 tuemail@example.com</p>
+        <p>📱 +57 300 000 0000</p>
+        <p>🌐 github.com/tuusuario</p>
+      </div>
+
+      <div class="skills">
+        <div class="section-title">Habilidades</div>
+        <div class="skill">
+          <span>HTML</span>
+          <div class="bar"><div class="html"></div></div>
+        </div>
+        <div class="skill">
+          <span>CSS</span>
+          <div class="bar"><div class="css"></div></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="bar"><div class="js"></div></div>
+        </div>
+        <div class="skill">
+          <span>Trabajo en equipo</span>
+          <div class="bar"><div class="teamwork"></div></div>
+        </div>
+        <div class="skill">
+          <span>Resolución de problemas</span>
+          <div class="bar"><div class="problem"></div></div>
+        </div>
+      </div>
     </div>
 
-    <div class="info">
-      <!-- Rama 2: Nombre -->
-      <div class="nombre">Danny Fernando Muñoz Pantoja</div>
+    <!-- Columna derecha -->
+    <div class="right">
+      <div class="nombre">Tu Nombre Aquí</div>
+      <div class="titulo">Estudiante de Informática | Desarrollador Web</div>
 
-      <!-- Rama 3: Habilidades -->
-        <h2>Habilidades</h2>
-        <ul>
-          <li>HTML y CSS</li>
-          <li>JavaScript</li>
-          <li>Trabajo en equipo</li>
-          <li>Resolución de problemas</li>
-        </ul>
+      <div class="right-section">
+        <h2>Perfil</h2>
+        <p>
+          Soy un estudiante apasionado por la informática y el desarrollo web, 
+          con interés en crear aplicaciones eficientes y bien diseñadas. 
+          Me caracterizo por mi responsabilidad, trabajo en equipo y capacidad 
+          de aprendizaje constante.
+        </p>
+      </div>
+
+      <div class="right-section">
+        <h2>Experiencia</h2>
+        <div class="item">
+          <h3>Proyecto Universitario - Desarrollo Web</h3>
+          <span>2024 - Presente</span>
+          <p>Creación de una aplicación web educativa con HTML, CSS, JavaScript y Supabase.</p>
+        </div>
+        <div class="item">
+          <h3>Freelance - Páginas Estáticas</h3>
+          <span>2023</span>
+          <p>Diseño de páginas informativas y personales para clientes locales.</p>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <h2>Educación</h2>
+        <div class="item">
+          <h3>Licenciatura en Informática</h3>
+          <span>Universidad de Nariño - En curso</span>
+        </div>
       </div>
     </div>
   </div>
